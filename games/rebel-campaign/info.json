@@ -1,0 +1,14 @@
+{
+ "id": "rebel-campaign",
+ "name": "Rebel Campaign",
+ "author": "Skipp",
+ "about": "A Star Wars original trilogy game for a Pinball 2000 cabinet that holds Star Wars Episode I, started from the Star Wars Episode I template. Win three missions (Trench Run, Hoth Defense, Endor Strike) from the right saucer, then fight the Battle of Endor three ball multiball from the left saucer. Passed the simulator, not yet tried on a real cabinet.",
+ "hardware": "p2kd",
+ "licence": "CC BY",
+ "version": "1",
+ "min_portal": "1.73.97",
+ "needs_ghost": true,
+ "rights_confirmed": true,
+ "shared": "2026-12-19",
+ "portal_version": "1.73.97"
+}
