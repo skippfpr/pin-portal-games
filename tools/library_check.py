@@ -36,6 +36,13 @@ BAD_SCRIPT = re.compile(
     r'|/etc/|/root\b|~/\.ssh|\.ssh/|/dev/(?!null)|python3?\s+-c|\bsh\s+-c|\bbash\s+-c|rm\s+-[a-zA-Z]*[rf][a-zA-Z]*\s+(/|~|\$HOME)|curl\s+(?!-s -m 2 -X POST -d \'\{"seconds":120\}\' http://localhost:8095/api/nav/pause)')
 
 
+# the only two places a start script of a starting point runs bash -c: the owner's own display program (Screens tab) and media controller command
+# (Game library tab), both typed into the portal on the cabinet and never part of the shared game (OTHER_DISPLAY_COMMAND must be empty in it)
+STANDARD_BASH_C = re.compile(
+    r'(?m)^[ \t]*(?:if \[ -n "\$OTHER_DISPLAY_COMMAND" \]; then bash -c "\$OTHER_DISPLAY_COMMAND" >/dev/null 2>&1 & pids\+=\(\$!\); else echo "[^"\n]*"; fi(?: ;;)?'
+    r'|if \[ "\$P2K_MC" = command \] && \[ -n "\$P2K_MC_COMMAND" \]; then bash -c "\$P2K_MC_COMMAND" >/dev/null 2>&1 & MC_PID=\$!; fi)[ \t]*$')
+
+
 def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -128,6 +135,9 @@ def scan_zip(zf, standard=None, zip_size=None):
         if ext == '.sh':
             txt = data.decode('utf-8', 'replace')
             code = re.sub(r'(?m)^\s*#.*$', '', txt)
+            if re.search(r"(?m)^\s*OTHER_DISPLAY_COMMAND=(?!'')\S", code):
+                err('the start script %s sets OTHER_DISPLAY_COMMAND, a shared game may not run a command of its own (leave it as OTHER_DISPLAY_COMMAND=\'\')' % rel); continue
+            code = STANDARD_BASH_C.sub('', code)         # the two lines every starting point has, which only run a command the owner typed in their own portal
             m = BAD_SCRIPT.search(code)
             if m:
                 err('the start script %s uses "%s", which a shared game may not' % (rel, m.group(0).strip()[:40])); continue
