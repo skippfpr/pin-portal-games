@@ -1,0 +1,13 @@
+{
+ "id": "ten-count-rfm",
+ "name": "Ten Count (Revenge From Mars)",
+ "author": "Skipp",
+ "about": "Ten Count: a two machine boxing game. Two Pinball 2000 cabinets play one bout over the network, one fighter per machine, with a round timer instead of a ball count. Shots throw punches that knock the other fighter's energy down, with combos, a charge meter, flurry and guard, knockdowns with a ten count, and three judges if it goes the distance. This is the Revenge From Mars side; it needs the referee program in the referee folder running on one PC. Tried in the simulator only, not yet on a real cabinet.",
+ "hardware": "p2kd",
+ "licence": "CC BY",
+ "version": "1",
+ "min_portal": "1.73.113",
+ "rights_confirmed": true,
+ "shared": "2026-12-29",
+ "portal_version": "1.73.113"
+}

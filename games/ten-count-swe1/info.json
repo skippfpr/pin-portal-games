@@ -1,0 +1,13 @@
+{
+ "id": "ten-count-swe1",
+ "name": "Ten Count (Star Wars Episode I)",
+ "author": "Skipp",
+ "about": "Ten Count: a two machine boxing game. Two Pinball 2000 cabinets play one bout over the network, one fighter per machine, with a round timer instead of a ball count. This is the Star Wars Episode I side, to pair with Ten Count on Revenge From Mars; it needs the referee program in the referee folder running on one PC. Its shot table is a guess from the manual switch names and the SWE1 template has not been tried on a real cabinet, so this is simulator only so far.",
+ "hardware": "p2kd",
+ "licence": "CC BY",
+ "version": "1",
+ "min_portal": "1.73.113",
+ "rights_confirmed": true,
+ "shared": "2026-12-29",
+ "portal_version": "1.73.113"
+}
