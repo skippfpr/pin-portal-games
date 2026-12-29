@@ -1,6 +1,40 @@
 {
  "games": [
   {
+   "id": "rebel-campaign",
+   "name": "Rebel Campaign V2",
+   "author": "Skipp",
+   "about": "A Star Wars original trilogy game for a Pinball 2000 cabinet that holds Star Wars Episode I, started from the Star Wars Episode I template. Three missions (Trench Run, Hoth Defense, Endor Strike) are live from the start of every ball with no timers: win them in any order and the Battle of Endor three ball multiball starts by itself. Lock a ball in each saucer for the Rebel Evacuation bonus multiball. Hold Start for 3 seconds to end a game. Passed the simulator, not yet tried on a real cabinet.",
+   "hardware": "p2kd",
+   "licence": "CC BY",
+   "version": "2",
+   "min_portal": "1.73.97",
+   "issue": 9,
+   "bytes": 585218,
+   "sha256": "d1002f501d956e024cb5fa6432afaa4eddd348f11bc16ce20e7b007aa786f840",
+   "reviewed": false,
+   "code": [
+    "start-rebel-campaign.sh",
+    "display/core.js",
+    "display/edit.js",
+    "display/sfx.js",
+    "display/index.html",
+    "display/campaign.js",
+    "display/game.js",
+    "display/backglass.html",
+    "display/voice.js",
+    "tests/__init__.py",
+    "tests/test_hiscore_entry.py",
+    "tests/test_lighting.py",
+    "tests/test_rebel_campaign.py",
+    "modes/quit_combo/code/quit_combo.py",
+    "modes/reset_game/code/reset_game.py",
+    "modes/hiscore_entry/code/hiscore_entry.py"
+   ],
+   "screenshot": false,
+   "updated": "2026-12-29"
+  },
+  {
    "id": "ten-count-rfm",
    "name": "Ten Count (Revenge From Mars)",
    "author": "Skipp",
