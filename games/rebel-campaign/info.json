@@ -2,13 +2,13 @@
  "id": "rebel-campaign",
  "name": "Rebel Campaign V2",
  "author": "Skipp",
- "about": "A Star Wars original trilogy game for a Pinball 2000 cabinet that holds Star Wars Episode I, started from the Star Wars Episode I template. Three missions (Trench Run, Hoth Defense, Endor Strike) are live from the start of every ball with no timers: win them in any order and the Battle of Endor three ball multiball starts by itself. Lock a ball in each saucer for the Rebel Evacuation bonus multiball. Light the six stand-up targets to raise the end of ball bonus multiplier up to x5. Hold Start for 3 seconds to end a game. Passed the simulator, not yet tried on a real cabinet.",
+ "about": "A Star Wars original trilogy game for a Pinball 2000 cabinet that holds Star Wars Episode I, started from the Star Wars Episode I template. Three missions (Trench Run, Hoth Defense, Endor Strike) are live from the start of every ball with no timers: win them in any order and the Battle of Endor three ball multiball starts by itself. Lock a ball in each saucer for the Rebel Evacuation bonus multiball. Light the six stand-up targets to raise the end of ball bonus multiplier up to x5. Hold Start for 3 seconds to end a game. Saving a high score no longer starts a new game on the last initial. Passed the simulator, not yet tried on a real cabinet.",
  "hardware": "p2kd",
  "licence": "CC BY",
- "version": "3",
+ "version": "4",
  "min_portal": "1.73.97",
  "needs_ghost": true,
  "rights_confirmed": true,
- "shared": "2026-12-29",
- "portal_version": "1.73.118"
+ "shared": "2026-12-30",
+ "portal_version": "1.73.121"
 }
