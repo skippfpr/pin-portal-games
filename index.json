@@ -12,7 +12,7 @@
    "issue": 9,
    "bytes": 607690,
    "sha256": "2fcff06c2ace4151c0a92b33ec832fecf6b32c027103583ed3bed2b3fc82ebba",
-   "reviewed": false,
+   "reviewed": true,
    "code": [
     "start-rebel-campaign.sh",
     "display/core.js",
